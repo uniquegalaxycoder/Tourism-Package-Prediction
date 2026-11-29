@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 # reading the data from folder
 df = pd.read_csv("tourism_project/data/tourism.csv")
 # will drop CusotmerID column
-df.drop(['CustomerID'], inpalce = True)
+df.drop(['CustomerID'], axis=1, inplace=True)
 
 # splitting data for train test split ( Features & Target column )
 X = df.drop(["ProdTaken"])
