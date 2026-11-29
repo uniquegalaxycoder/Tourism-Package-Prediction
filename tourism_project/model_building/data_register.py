@@ -1,16 +1,16 @@
 
-import pandas as pd 
+import pandas as pd
 
 # data address
 my_data = f"tourism_project/data/tourism.csv"
-# loading data 
+# loading data
 df = pd.read_csv(my_data)
 
-# validate the expected columns are present before registering it
+# validate the expected columns are present
 excepted_columns = [
        'ProdTaken', 'Age', 'TypeofContact',
        'CityTier', 'Occupation', 'Gender',
-       'NumberOfPersonVisiting', 
+       'NumberOfPersonVisiting',
        'PreferredPropertyStar', 'MaritalStatus', 'NumberOfTrips', 'Passport',
        'OwnCar', 'NumberOfChildrenVisiting',
        'Designation', 'MonthlyIncome']
