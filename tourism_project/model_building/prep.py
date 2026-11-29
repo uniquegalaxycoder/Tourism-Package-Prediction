@@ -3,7 +3,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 
 # reading the data from folder
-df = pd.read_csv("tourism_project/model_building/tourism_project/data/tourism.csv")
+df = pd.read_csv("tourism_project/data/tourism.csv")
 # will drop CusotmerID column
 df.drop(['CustomerID'], inpalce = True)
 
