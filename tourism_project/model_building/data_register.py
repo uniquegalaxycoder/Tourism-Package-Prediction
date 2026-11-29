@@ -2,7 +2,7 @@
 import pandas as pd 
 
 # data address
-my_data = f"tourism_project/model_building/tourism_project/data/tourism.csv"
+my_data = f"tourism_project/data/tourism.csv"
 # loading data 
 df = pd.read_csv(my_data)
 
